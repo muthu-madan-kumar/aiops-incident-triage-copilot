@@ -1,0 +1,22 @@
+[
+  {
+    "incident_id": "INC-2026-0412",
+    "title": "P1: Checkout 504 Gateway Timeouts & Elevated Latency across EU/APAC Storefronts",
+    "severity": "P1",
+    "status": "Open",
+    "reported_at": "2026-12-23T12:15:00Z",
+    "affected_services": ["checkout-api", "aem-dispatcher", "payment-gateway-adapter"],
+    "symptoms": "Customers experiencing 504 Gateway Timeout during final order submission. Synthetic monitors failing at 42% error rate.",
+    "assigned_group": "Commerce-AIOps-L2"
+  },
+  {
+    "incident_id": "INC-2026-0419",
+    "title": "P2: Origin CPU Spike & Dispatcher Cache Miss Surge after GlobalLink Content Sync",
+    "severity": "P2",
+    "status": "Open",
+    "reported_at": "2026-12-23T14:40:00Z",
+    "affected_services": ["aem-dispatcher", "aem-publish-cluster"],
+    "symptoms": "Origin AEM Publish CPU exceeded 92%. Cache hit ratio dropped from 94% to 18% immediately following scheduled localization publish.",
+    "assigned_group": "Commerce-Platform-Ops"
+  }
+]

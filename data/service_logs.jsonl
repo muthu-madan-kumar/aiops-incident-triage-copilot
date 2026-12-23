@@ -1,0 +1,7 @@
+{"timestamp": "2026-12-23T12:08:11Z", "service": "aem-dispatcher", "level": "WARN", "trace_id": "tr-8810", "message": "Upstream proxy timeout waiting for /api/v2/checkout/submit (30000ms)"}
+{"timestamp": "2026-12-23T12:09:44Z", "service": "payment-gateway-adapter", "level": "INFO", "trace_id": "tr-8812", "message": "External PSP handshake healthy; avg latency 145ms"}
+{"timestamp": "2026-12-23T12:10:02Z", "service": "checkout-api", "level": "ERROR", "trace_id": "tr-8815", "message": "SQLAlchemyQueuePoolTimeout: QueuePool limit of size 25 overflow 10 reached, connection timed out, timeout 30.00"}
+{"timestamp": "2026-12-23T12:11:19Z", "service": "checkout-api", "level": "ERROR", "trace_id": "tr-8819", "message": "Transaction rollback on OrderLockService.acquire_lock(): waiting for idle connection from azure-sql-orders"}
+{"timestamp": "2026-12-23T12:12:50Z", "service": "aem-dispatcher", "level": "ERROR", "trace_id": "tr-8824", "message": "HTTP 504 Gateway Timeout returned to client IP 10.24.19.8 on POST /checkout"}
+{"timestamp": "2026-12-23T14:28:10Z", "service": "aem-dispatcher", "level": "WARN", "trace_id": "tr-9101", "message": "Global invalidation detected on .stat file at depth 0; 148,000 cached HTML fragments invalidated"}
+{"timestamp": "2026-12-23T14:32:05Z", "service": "aem-publish-cluster", "level": "ERROR", "trace_id": "tr-9114", "message": "ThreadPool saturated (200/200 active threads) rendering uncached /content/smh/en-gb/catalog.html"}

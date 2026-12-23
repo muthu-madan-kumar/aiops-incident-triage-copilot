@@ -1,0 +1,9 @@
+services:
+  aiops-copilot:
+    build: .
+    container_name: aiops-incident-triage-copilot
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    restart: unless-stopped

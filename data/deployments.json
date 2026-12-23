@@ -1,0 +1,20 @@
+[
+  {
+    "change_id": "CHG-99812",
+    "service_name": "checkout-api",
+    "version": "v4.18.2",
+    "deployed_at": "2026-12-23T11:50:00Z",
+    "deployed_by": "gitlab-ci-release-bot",
+    "summary": "Enabled synchronous inventory lock check inside checkout transaction block; DB max_pool_size left at default 25.",
+    "risk_level": "Medium"
+  },
+  {
+    "change_id": "CHG-99815",
+    "service_name": "aem-dispatcher",
+    "version": "v2.9.0",
+    "deployed_at": "2026-12-23T14:25:00Z",
+    "deployed_by": "globallink-connector-sync",
+    "summary": "Triggered root-level /content/smh statfileslevel=0 flush across 18 locales.",
+    "risk_level": "High"
+  }
+]
