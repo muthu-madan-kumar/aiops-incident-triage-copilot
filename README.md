@@ -1,3 +1,5 @@
+[![CI](https://github.com/muthu-madan-kumar/aiops-incident-triage-copilot/actions/workflows/ci.yml/badge.svg)](https://github.com/muthu-madan-kumar/aiops-incident-triage-copilot/actions/workflows/ci.yml)
+
 # AIOps Incident Triage, MCP Tooling & Automated RCA Copilot
 
 An enterprise-grade **Agentic AI & AIOps Copilot** designed to accelerate Root Cause Analysis (RCA) and reduce Mean Time to Resolution (MTTR) for P1/P2 production incidents. 
