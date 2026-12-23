@@ -24,4 +24,4 @@ jobs:
           pip install -r requirements.txt
 
       - name: Run unit tests (MCP & Pydantic schemas)
-        run: pytest -v
+        run: python -m pytest -v
